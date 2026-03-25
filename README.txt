@@ -1,0 +1,1 @@
+Sube estos archivos en la raíz del repositorio o de Netlify: index.html, mujer.html, hombre.html, contacto.html, styles.css, data.js, render.js, layout.js y assets/.

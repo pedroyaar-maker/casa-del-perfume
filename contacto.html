@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Casa de Fragancias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="contact-card">
+          <span class="kicker">Contacto</span>
+          <h1 class="display">Estamos listos para atenderte</h1>
+          <p>Si viste una fragancia que te interesó, escríbenos directamente por WhatsApp. También puedes compartir esta página con tus clientes desde un enlace público.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/573205513536?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Casa%20de%20Fragancias%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Escribir al WhatsApp</a>
+            <a class="btn btn-secondary" href="mujer.html">Ver catálogo mujer</a>
+            <a class="btn btn-secondary" href="hombre.html">Ver catálogo hombre</a>
+          </div>
+          <p class="note">Número configurado: +57 320 551 3536</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <a class="floating-wa" href="https://wa.me/573205513536?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Casa%20de%20Fragancias%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <script src="data.js"></script>
+  <script src="layout.js"></script>
+  <script>
+    document.getElementById('header').innerHTML = header('contacto');
+    document.getElementById('footer').innerHTML = footer();
+    attachMenu();
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fragancias para mujer | Casa de Fragancias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-box">
+          <span class="kicker">Catálogo</span>
+          <h1 class="display">Fragancias para mujer</h1>
+          <p>Consulta la referencia que más te guste y escríbenos por WhatsApp para recibir información.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid" id="womenGrid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <a class="floating-wa" href="contacto.html">WhatsApp</a>
+
+  <script src="data.js"></script>
+  <script src="layout.js"></script>
+  <script src="render.js"></script>
+  <script>
+    document.getElementById('header').innerHTML = header('mujer');
+    document.getElementById('footer').innerHTML = footer();
+    renderProducts('#womenGrid', womenProducts);
+    attachMenu();
+  </script>
+</body>
+</html>

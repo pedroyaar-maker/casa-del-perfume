@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fragancias para hombre | Casa de Fragancias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-box">
+          <span class="kicker">Catálogo</span>
+          <h1 class="display">Fragancias para hombre</h1>
+          <p>Descubre la colección masculina y consulta la disponibilidad por WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid" id="menGrid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <a class="floating-wa" href="contacto.html">WhatsApp</a>
+
+  <script src="data.js"></script>
+  <script src="layout.js"></script>
+  <script src="render.js"></script>
+  <script>
+    document.getElementById('header').innerHTML = header('hombre');
+    document.getElementById('footer').innerHTML = footer();
+    renderProducts('#menGrid', menProducts);
+    attachMenu();
+  </script>
+</body>
+</html>

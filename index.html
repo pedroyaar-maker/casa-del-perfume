@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa de Fragancias</title>
+  <meta name="description" content="Catálogo elegante de fragancias para mujer y hombre.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="kicker">Catálogo premium</span>
+          <h1 class="display">Fragancias con estilo, presencia y personalidad.</h1>
+          <p class="lead">Descubre una selección de perfumes para mujer y hombre en una experiencia más elegante, visual y fácil de navegar desde celular o computador.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mujer.html">Ver mujer</a>
+            <a class="btn btn-secondary" href="hombre.html">Ver hombre</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/logo/logo-principal.jpeg" alt="Casa de Fragancias">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container features">
+        <article class="feature">
+          <h3>Atención por WhatsApp</h3>
+          <p>Cada producto lleva un acceso directo para consultar de forma rápida y personalizada.</p>
+        </article>
+        <article class="feature">
+          <h3>Catálogo por categorías</h3>
+          <p>Separación clara entre fragancias para mujer y hombre para una navegación más cómoda.</p>
+        </article>
+        <article class="feature">
+          <h3>Diseño más profesional</h3>
+          <p>Mismo estilo negro y dorado, pero con una estructura más estética y mejor adaptada a celular.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-banner">
+        <article class="split-card">
+          <span class="kicker">Mujer</span>
+          <h3>Fragancias femeninas</h3>
+          <p>Dulces, sofisticadas, modernas y con mucha personalidad.</p>
+          <a class="btn btn-primary" href="mujer.html">Entrar a mujer</a>
+        </article>
+        <article class="split-card">
+          <span class="kicker">Hombre</span>
+          <h3>Fragancias masculinas</h3>
+          <p>Opciones intensas, elegantes y versátiles para distintos estilos.</p>
+          <a class="btn btn-primary" href="hombre.html">Entrar a hombre</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <a class="floating-wa" href="contacto.html">WhatsApp</a>
+
+  <script src="data.js"></script>
+  <script src="layout.js"></script>
+  <script>
+    document.getElementById('header').innerHTML = header('inicio');
+    document.getElementById('footer').innerHTML = footer();
+    attachMenu();
+  </script>
+</body>
+</html>
